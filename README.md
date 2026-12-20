@@ -2,6 +2,8 @@
 
 Ingeniería de Software · 7mo semestre · Docente: Isaac Torres · Autor: Alejandro Villena
 
+**Video demostrativo:** [ver video de la Tarea 3](https://liveespochedu-my.sharepoint.com/:v:/g/personal/neyser_villena_espoch_edu_ec/IQARua00a1fTRJINcCPFTyHRAUEc4FtXcUCi37WiNg-ipBA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=lRTfMR) · **Informe:** [`informe/Informe_Tarea3_Aprendizaje_por_Refuerzo.pdf`](informe/Informe_Tarea3_Aprendizaje_por_Refuerzo.pdf)
+
 Q-Learning tabular en tres partes, todas en el notebook
 [`Tarea3_Aprendizaje_por_Refuerzo.ipynb`](Tarea3_Aprendizaje_por_Refuerzo.ipynb) (ya ejecutado, sin errores).
 
